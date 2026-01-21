@@ -21,6 +21,6 @@ A document management platform for professional firms.
 - **Tools:** Docker, Git, PostgreSQL.
 
 ### 📫 Contact Me
-- **LinkedIn:** https://www.linkedin.com/in/allo75/
+- **LinkedIn:** [allo75](https://www.linkedin.com/in/allo75/)
 - **Email:** andrea@just-code.it
 
