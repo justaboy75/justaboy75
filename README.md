@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Andrea!
 
-<!--
-**justaboy75/justaboy75** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior Software Engeneer and Full-Stack Developer with a pragmatic approach: I build software solutions that accelerate business.
 
-Here are some ideas to get you started:
+I’m looking to collaborate on high-performance web applications, API integrations, and projects requiring a solid PHP/PostgreSQL backend combined with a modern frontend.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Ask me about dockerizing full-stack environments, handling data, and creating intuitive dashboards.
+
+I'm available for Freelance collaborations, contractor projects, technical consulting.
+
+
+### 🚀 Featured project: [StudioSync](link-to-repo)
+A document management platform for professional firms.
+- **Backend:** PHP 8, PostgreSQL (Security: BCRYPT, SQL Injection prevention).
+- **Frontend:** Next.js 14, Tailwind CSS (UX: Drag & Drop, Real Progress Bars).
+- **DevOps:** Docker & Docker-Compose for fast and isolated deployment.
+
+### 🛠️ My Technology Stack
+- **Languages:** PHP, TypeScript, SQL.
+- **Frameworks:** Next.js, React.js, ExtJS.
+- **Tools:** Docker, Git, PostgreSQL.
+
+### 📫 Contact Me
+- **LinkedIn:** https://www.linkedin.com/in/allo75/
+- **Email:** andrea@just-code.it
+
