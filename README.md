@@ -9,7 +9,7 @@ Ask me about dockerizing full-stack environments, handling data, and creating in
 I'm available for Freelance collaborations, contractor projects, technical consulting.
 
 
-### 🚀 Featured project: [StudioSync](link-to-repo)
+### 🚀 Featured project: [StudioSync](https://github.com/justaboy75/studiosync)
 A document management platform for professional firms.
 - **Backend:** PHP 8, PostgreSQL (Security: BCRYPT, SQL Injection prevention).
 - **Frontend:** Next.js 14, Tailwind CSS (UX: Drag & Drop, Real Progress Bars).
