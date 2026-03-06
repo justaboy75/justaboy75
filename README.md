@@ -1,6 +1,6 @@
 # Hi, I'm Andrea!
 
-Senior Software Engeneer and Full-Stack Developer with a pragmatic approach: I build software solutions that accelerate business.
+Senior Software Engineer and Full-Stack Developer with a pragmatic approach: I build software solutions that accelerate business.
 
 I’m looking to collaborate on high-performance web applications, API integrations, and projects requiring a solid PHP/PostgreSQL backend combined with a modern frontend.
 
